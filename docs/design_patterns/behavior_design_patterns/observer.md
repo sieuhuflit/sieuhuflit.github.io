@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Observer Pattern Problem:
+:::danger[The Observer Pattern Problem:]
 In software development, you may encounter scenarios where one object needs to notify multiple other objects about changes in its state. Without the Observer Pattern, you might end up with a tightly coupled system where the subject object (the one being observed) directly calls methods on all the observer objects. This results in inflexible code and difficulty in managing relationships between subjects and observers.
 
 For example, consider a stock market application where multiple clients need to be notified when the price of a particular stock changes. Without the Observer Pattern, you might have to hardcode the logic to notify each client, leading to tight coupling.
@@ -57,7 +57,7 @@ In this code, the StockMarket directly calls the update method on all clients wh
 
 ## Solution
 
-:::success The Observer Pattern Solution:
+:::success[The Observer Pattern Solution:]
 The Observer Pattern defines a one-to-many dependency between objects. It allows a subject object to maintain a list of observers (also known as subscribers) and notify them of changes without knowing the details of the observers. This decouples the subject from its observers and provides a flexible way to add, remove, or notify observers about changes in the subject's state.
 
 ```js

@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Composite Pattern Problem:
+:::danger[The Composite Pattern Problem:]
 In software development, you may need to represent complex hierarchies or structures of objects where individual objects and compositions of objects share a common interface. For example, you might want to represent a tree structure of nodes, where a node can be either a leaf node (individual object) or a composite node (collection of objects).
 
 Without the Composite Pattern, you may have to treat leaf objects and composite objects differently in your code, leading to complex conditional logic and difficulty in managing the hierarchy.
@@ -54,7 +54,7 @@ In this code, we attempt to represent a tree structure using a TreeNode class. H
 
 ## Solution
 
-:::success The Composite Pattern Solution:
+:::success[The Composite Pattern Solution:]
 The Composite Pattern allows you to compose objects into tree structures to represent part-whole hierarchies. It defines a uniform interface for both individual objects and compositions of objects. This enables you to treat individual objects and compositions of objects uniformly, simplifying the code that interacts with the hierarchy.
 
 ```js

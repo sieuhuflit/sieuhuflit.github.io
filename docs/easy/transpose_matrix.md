@@ -5,7 +5,7 @@ tags:
 
 # Transpose Matrix
 
-:::info Transpose Matrix
+:::info[Transpose Matrix]
 
 You're given a 2D array of integers matrix. Write a function that returns the transpose of the matrix.
 

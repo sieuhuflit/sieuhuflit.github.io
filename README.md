@@ -1,41 +1,27 @@
-# Website
+# sieuhuflit.github.io
 
-This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+Personal site of Sieu Thai: projects and coding notes. Built with [Astro](https://astro.build), served by GitHub Pages at https://sieuhuflit.github.io.
 
-### Installation
+## Where things are
 
-```
-$ yarn
-```
+| Path | What |
+|---|---|
+| `src/pages/index.astro` | Home page |
+| `src/pages/capybara-defense/*.md` | Capybara Defense home, privacy policy, terms, support (URLs used by the App Store, Google Play and AdMob: keep them) |
+| `docs/**/*.md` | Coding notes, served at `/docs/<folder>/<file>`. Each folder's `_category_.json` gives its label and order |
+| `public/` | Files served as they are: `app-ads.txt` (AdMob), `favicon.svg` |
+| `src/layouts/`, `src/styles/global.css` | Page frame and styles |
+| `src/plugins/callouts.mjs` | `:::info[Title]` ... `:::` callout boxes in notes (also `danger`, `success`) |
 
-### Local Development
+## Commands
 
-```
-$ yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-### Deployment
-
-Using SSH:
-
-```
-$ USE_SSH=true yarn deploy
+```sh
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # static site in dist/
+npm run preview  # serve dist/
 ```
 
-Not using SSH:
+## Deploy
 
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Pushing to `main` runs `.github/workflows/deploy.yml`: build, then publish `dist/` to the `gh-pages` branch, which GitHub Pages serves. Pull requests only run the build (`test-deploy.yml`).

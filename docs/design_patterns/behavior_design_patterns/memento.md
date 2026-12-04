@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Memento Pattern Problem:
+:::danger[The Memento Pattern Problem:]
 In software development, you may have scenarios where you need to capture and restore an object's internal state without exposing its details. For example, consider a text editor where you want to implement undo/redo functionality. Without the Memento Pattern, you might need to expose the entire state of the editor, leading to tight coupling and a lack of encapsulation.
 
 ```js
@@ -48,7 +48,7 @@ In this code, the text editor directly manages its content, and the client code 
 
 ## Solution
 
-:::success The Memento Pattern Solution:
+:::success[The Memento Pattern Solution:]
 The Memento Pattern provides a way to capture an object's internal state and externalize it, allowing the object to be restored to that state at a later time. It involves three key components: the originator (the object whose state needs to be saved), the memento (a snapshot of the state), and the caretaker (responsible for storing and retrieving mementos). This pattern promotes encapsulation and allows for easy undo/redo functionality.
 
 ```js

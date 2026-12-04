@@ -1,6 +1,6 @@
 # One Edit
 
-:::info One Edit
+:::info[One Edit]
 
 You're given two strings stringOne and stringTwo. Write a function that determines if these two strings can be made equal using only one edit.
 

@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import { noteSections } from '../lib/notes';
+
+const sections = await noteSections();
+// One card per top-level notes group (Easy, Medium, Design Patterns) with its note count.
+const groups = new Map<string, { href: string; count: number }>();
+for (const s of sections) {
+  const top = s.key.split('/')[0];
+  const g = groups.get(s.group) ?? { href: `/docs#${top}`, count: 0 };
+  g.count += s.notes.length;
+  groups.set(s.group, g);
+}
+---
+
+<Base>
+  <div class="hero">
+    <h1>Hi, I'm Sieu Thai.</h1>
+    <p>I build apps and games. This is where I keep my projects and my coding notes.</p>
+    <div class="links">
+      <a class="button primary" href="/capybara-defense">Capybara Defense</a>
+      <a class="button" href="/docs">Coding notes</a>
+      <a class="button" href="https://github.com/sieuhuflit">GitHub</a>
+    </div>
+  </div>
+
+  <section>
+    <h2 class="section-title">Projects</h2>
+    <div class="card project">
+      <div class="project-icon" aria-hidden="true">🦫</div>
+      <div>
+        <h3><a href="/capybara-defense">Capybara Defense</a></h3>
+        <p>
+          A backpack-merge tower defense game for iPhone and Android. Merge capybaras, place
+          them on the board and hold the line against waves of critters.
+        </p>
+        <div class="meta">
+          <a href="/capybara-defense/support">Support</a>
+          <a href="/capybara-defense/privacy">Privacy Policy</a>
+          <a href="/capybara-defense/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Coding notes</h2>
+    <div class="cards">
+      {[...groups].map(([label, g]) => (
+        <a class="card" href={g.href}>
+          <h3>{label}</h3>
+          <p>{g.count} notes</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Contact</h2>
+    <p>
+      Email <a href="mailto:sieuhuflit@gmail.com">sieuhuflit@gmail.com</a> or find me on{' '}
+      <a href="https://github.com/sieuhuflit">GitHub</a>.
+    </p>
+  </section>
+</Base>

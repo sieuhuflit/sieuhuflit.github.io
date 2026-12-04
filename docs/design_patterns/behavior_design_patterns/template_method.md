@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Template Method Pattern Problem:
+:::danger[The Template Method Pattern Problem:]
 In software development, you may have scenarios where you need to define the skeleton of an algorithm in a base class, but allow certain steps of the algorithm to be implemented by subclasses. Without the Template Method Pattern, you might create a monolithic method with conditional statements that determine the flow of the algorithm. This can lead to code duplication, reduced reusability, and difficulty in maintaining and extending the algorithm.
 
 For example, consider a process for making different types of beverages (e.g., coffee, tea). Without the Template Method Pattern, you might have a single method with conditionals to handle the specific steps for each beverage type.
@@ -77,7 +77,7 @@ In this code, each beverage class (Coffee and Tea) has its own prepare method wi
 
 ## Solution
 
-:::success The Template Method Pattern Solution:
+:::success[The Template Method Pattern Solution:]
 The Template Method Pattern defines the structure of an algorithm in a base class (template method) but allows subclasses to override specific steps of the algorithm. It promotes code reuse, provides a consistent structure for algorithms, and ensures that certain steps are enforced while allowing flexibility for customization.
 
 ```js

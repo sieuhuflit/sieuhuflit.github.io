@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/Page.astro
 title: Capybara Defense Terms of Service
 description: Terms of Service for Capybara Defense.
 ---

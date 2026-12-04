@@ -5,7 +5,7 @@ tags:
 
 # Split Binary Tree
 
-:::info Split Binary Tree
+:::info[Split Binary Tree]
 Write a function that takes in a Binary Tree with at least one node and checks if that Binary Tree can be split into two Binary Trees of equal sum by removing a single edge. If this split is possible, return the new sum of each Binary Tree, otherwise return 0. Note that you do not need to return the edge that was removed.
 
 The sum of a Binary Tree is the sum of all values in that Binary Tree.

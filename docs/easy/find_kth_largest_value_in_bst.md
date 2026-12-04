@@ -5,7 +5,7 @@ tags:
 
 # Find Kth Largest Value In BST
 
-:::info Find Kth Largest Value In BST
+:::info[Find Kth Largest Value In BST]
 Write a function that takes in a Binary Search Tree (BST) and a positive integer k and returns the kth largest integer contained in the BST.
 
 You can assume that there will only be integer values in the BST and that k is less than or equal to the number of nodes in the tree.

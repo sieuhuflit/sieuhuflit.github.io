@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Bridge Pattern Problem:
+:::danger[The Bridge Pattern Problem:]
 In software development, you may encounter situations where you have a hierarchy of abstractions and multiple implementations for those abstractions. The traditional inheritance-based approach can lead to a complex and inflexible class hierarchy. Additionally, changes in the implementation classes can affect all subclasses, leading to maintenance challenges.
 
 For example, imagine a scenario where you have different shapes (abstractions) like circles and rectangles and different rendering engines (implementations) like vector and raster. Without the Bridge Pattern, you might create a complex hierarchy of shape subclasses for each rendering engine, which can be hard to manage.
@@ -79,7 +79,7 @@ In this code, we have a hierarchy of shapes (abstractions) and two rendering eng
 
 ## Solution
 
-:::success The Bridge Pattern Solution:
+:::success[The Bridge Pattern Solution:]
 The Bridge Pattern decouples the abstraction from its implementation, allowing both to vary independently. It involves creating two separate hierarchies: one for abstractions (e.g., shapes) and one for implementations (e.g., rendering engines). The abstraction holds a reference to an implementation object, and the client code interacts with the abstraction.
 
 This separation of concerns improves flexibility, maintainability, and allows for new combinations of abstractions and implementations without changing existing code.

@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Flyweight Pattern Problem:
+:::danger[The Flyweight Pattern Problem:]
 In software development, you may encounter scenarios where you need to work with a large number of objects that have shared intrinsic (invariant) properties. Creating and managing individual objects for each instance can lead to high memory consumption and inefficiency, especially when most of the object's data is the same.
 
 For example, consider a text editor where you need to render a large document with many characters. Creating a separate object for each character, including its font and size information, can consume a significant amount of memory and slow down the application.
@@ -39,7 +39,7 @@ In this code, we create individual Character objects for each character in a lar
 
 ## Solution
 
-:::success The Flyweight Pattern Solution:
+:::success[The Flyweight Pattern Solution:]
 The Flyweight Pattern aims to minimize memory usage and improve performance by sharing as much as possible among similar objects. It achieves this by separating the intrinsic (shared) state from the extrinsic (unique) state of objects. The intrinsic state is shared, and the extrinsic state is passed in when needed.
 
 ```js

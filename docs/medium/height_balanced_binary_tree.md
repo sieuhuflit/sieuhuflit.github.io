@@ -5,7 +5,7 @@ tags:
 
 # Height Balanced Binary Tree
 
-:::info Height Balanced Binary Tree
+:::info[Height Balanced Binary Tree]
 You're given the root node of a Binary Tree. Write a function that returns true if this Binary Tree is height balanced and false if it isn't.
 
 A Binary Tree is height balanced if for each node in the tree, the difference between the height of its left subtree and the height of its right subtree is at most 1.

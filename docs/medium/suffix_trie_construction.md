@@ -1,6 +1,6 @@
 # Suffix Trie Construction
 
-:::info Suffix Trie Construction
+:::info[Suffix Trie Construction]
 
 Write a SuffixTrie class for a Suffix-Trie-like data structure. The class should have a root property set to be the root node of the trie and should support:
 

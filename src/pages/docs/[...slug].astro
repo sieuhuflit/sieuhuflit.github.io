@@ -1,0 +1,52 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { noteSections, noteTitle, type Note } from '../../lib/notes';
+
+export async function getStaticPaths() {
+  const sections = await noteSections();
+  return sections.flatMap((section) =>
+    section.notes.map((note, i) => ({
+      params: { slug: note.id },
+      props: {
+        note,
+        section: section.label,
+        anchor: section.key.split('/')[0],
+        prev: section.notes[i - 1],
+        next: section.notes[i + 1],
+      },
+    })),
+  );
+}
+
+interface Props {
+  note: Note;
+  section: string;
+  anchor: string;
+  prev?: Note;
+  next?: Note;
+}
+
+const { note, section, anchor, prev, next } = Astro.props;
+const { Content } = await render(note);
+const title = noteTitle(note);
+---
+
+<Base title={title} description={`${title}: ${section} coding note.`}>
+  <div class="crumbs">
+    <a href="/docs">Notes</a> / <a href={`/docs#${anchor}`}>{section}</a>
+  </div>
+  <article class="prose">
+    <Content />
+  </article>
+  {(prev || next) && (
+    <nav class="pager" aria-label="More notes">
+      {prev && (
+        <a href={`/docs/${prev.id}`}><small>Previous</small>{noteTitle(prev)}</a>
+      )}
+      {next && (
+        <a class="next" href={`/docs/${next.id}`}><small>Next</small>{noteTitle(next)}</a>
+      )}
+    </nav>
+  )}
+</Base>

@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Singleton Pattern Problem:
+:::danger[The Singleton Pattern Problem:]
 In software development, there are situations where you need to ensure that a class has only one instance, and that instance should provide a global point of access. Some common scenarios include managing configuration settings, database connections, or maintaining a single point of control for resources.
 
 Without the Singleton Pattern, multiple instances of a class can be created, leading to unintended consequences such as wasted resources or conflicting state.
@@ -38,7 +38,7 @@ In this code, we create multiple instances of the Logger class. Each instance ma
 
 ## Solution
 
-:::success The Singleton Pattern Solution:
+:::success[The Singleton Pattern Solution:]
 The Singleton Pattern restricts the instantiation of a class to a single instance and provides a global point of access to that instance. It ensures that there's only one instance of the class in the entire application and allows that instance to be accessed from anywhere within the codebase.
 
 ```js

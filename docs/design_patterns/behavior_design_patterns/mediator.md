@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Mediator Pattern Problem:
+:::danger[The Mediator Pattern Problem:]
 In software development, when you have a complex system with multiple objects that need to communicate with each other, direct communication between objects can lead to tight coupling and make the system difficult to maintain and extend. Additionally, changes to one object may require modifications in several other objects.
 
 For example, consider a chat application where multiple users can send messages to each other. Without the Mediator Pattern, users might need to be aware of each other's presence and handle message routing directly, resulting in complex and tightly coupled code.
@@ -39,7 +39,7 @@ In this code, users directly send messages to each other, resulting in tight cou
 
 ## Solution
 
-:::success The Mediator Pattern Solution:
+:::success[The Mediator Pattern Solution:]
 The Mediator Pattern addresses this issue by introducing a mediator object that centralizes communication between objects. Instead of objects communicating directly with each other, they communicate through the mediator. This promotes loose coupling, simplifies communication, and makes it easier to add new objects or change interactions.
 
 ```js

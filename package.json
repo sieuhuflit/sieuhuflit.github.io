@@ -1,50 +1,16 @@
 {
-  "name": "blog",
-  "version": "0.0.0",
+  "name": "sieuhuflit.github.io",
+  "type": "module",
   "private": true,
   "scripts": {
-    "docusaurus": "docusaurus",
-    "start": "docusaurus start",
-    "build": "docusaurus build",
-    "swizzle": "docusaurus swizzle",
-    "deploy": "docusaurus deploy",
-    "clear": "docusaurus clear",
-    "serve": "docusaurus serve",
-    "write-translations": "docusaurus write-translations",
-    "write-heading-ids": "docusaurus write-heading-ids",
-    "typecheck": "tsc",
-    "generate-pdf": "npx mr-pdf --initialDocURLs='https://sieuhuflit.github.io/docs/intro' --contentSelector='article' --paginationSelector='a.pagination-nav__link--next' --excludeSelectors='.margin-vert--xl a' --coverImage='https://docusaurus.io/img/docusaurus.png' --coverTitle='sieuhuflit' --pdfFormat='A4' --outputPDFFilename book.pdf"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
   },
   "dependencies": {
-    "@docusaurus/core": "2.4.0",
-    "@docusaurus/preset-classic": "2.4.0",
-    "@docusaurus/theme-classic": "^2.4.0",
-    "@docusaurus/theme-live-codeblock": "^2.4.0",
-    "@docusaurus/theme-search-algolia": "^2.4.0",
-    "@mdx-js/react": "^1.6.22",
-    "clsx": "^1.2.1",
-    "prism-react-renderer": "^1.3.5",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2"
-  },
-  "devDependencies": {
-    "@docusaurus/module-type-aliases": "2.4.0",
-    "@tsconfig/docusaurus": "^1.0.5",
-    "typescript": "^4.7.4"
-  },
-  "browserslist": {
-    "production": [
-      ">0.5%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "engines": {
-    "node": ">=16.14"
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "astro": "^7.4.14",
+    "satteri": "^0.11.7"
   }
 }

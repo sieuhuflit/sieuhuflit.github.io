@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Strategy Pattern Problem:
+:::danger[The Strategy Pattern Problem:]
 In software development, you may need to implement different algorithms or behaviors for a particular task. Without the Strategy Pattern, you might end up with conditional statements to select the appropriate algorithm based on specific conditions. This approach leads to code that is difficult to maintain, inflexible, and tightly coupled to the algorithms.
 
 For example, consider a sorting algorithm that needs to be flexible enough to switch between various sorting methods (e.g., bubble sort, merge sort, quicksort). Without the Strategy Pattern, you might use if-else statements to choose the sorting algorithm, making the code complex and less extensible.
@@ -54,7 +54,7 @@ In this code, the client code directly selects and uses sorting algorithms based
 
 ## Solution
 
-:::success The Strategy Pattern Solution:
+:::success[The Strategy Pattern Solution:]
 The Strategy Pattern defines a family of interchangeable algorithms, encapsulates each algorithm in a separate class (strategy), and allows clients to choose and switch between these strategies at runtime. It promotes flexibility, encapsulation, and clean separation of concerns.
 
 ```js

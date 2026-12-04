@@ -1,6 +1,6 @@
 # Minimum Characters For Words
 
-:::info Minimum Characters For Words
+:::info[Minimum Characters For Words]
 
 Write a function that takes in an array of words and returns the smallest array of characters needed to form all of the words. The characters don't need to be in any particular order.
 

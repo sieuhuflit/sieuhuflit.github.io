@@ -5,7 +5,7 @@ tags:
 
 # Validate BST
 
-:::info Validate BST
+:::info[Validate BST]
 
 Write a function that takes in a potentially invalid Binary Search Tree (BST) and returns a boolean representing whether the BST is valid.
 

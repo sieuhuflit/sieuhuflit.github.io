@@ -1,7 +1,8 @@
 {
-  "label": "Structure Design Patterns",
+  "label": "Structural Design Patterns",
   "link": {
     "type": "generated-index",
     "description": "Structure Design Patterns"
-  }
+  },
+  "position": 2
 }

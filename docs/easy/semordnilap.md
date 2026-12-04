@@ -1,6 +1,6 @@
 # Semordnilap
 
-:::info Semordnilap
+:::info[Semordnilap]
 Semordnilap
 Write a function that takes in a list of unique strings and returns a list of semordnilap pairs.
 

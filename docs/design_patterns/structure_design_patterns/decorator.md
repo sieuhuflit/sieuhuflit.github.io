@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Decorator Pattern Problem:
+:::danger[The Decorator Pattern Problem:]
 In software development, you may need to add behavior or responsibilities to individual objects dynamically, without affecting other objects of the same class. Traditional inheritance-based approaches involve creating a large number of subclasses for each combination of behaviors, leading to a class explosion and inflexibility.
 
 For example, consider a scenario where you have a Coffee class, and you want to add additional options like milk, sugar, or caramel to a coffee order. Without the Decorator Pattern, you might need to create subclasses for each possible combination, which is impractical.
@@ -45,7 +45,7 @@ In this code, we attempt to add options (e.g., milk, sugar) to a coffee order by
 
 ## Solution
 
-:::success The Decorator Pattern Solution:
+:::success[The Decorator Pattern Solution:]
 The Decorator Pattern allows you to attach additional behaviors or responsibilities to objects dynamically. It involves creating a set of decorator classes that wrap the base object (component) and provide additional functionality without modifying the original class. Decorators follow the same interface as the component they decorate, making them interchangeable.
 
 ```js

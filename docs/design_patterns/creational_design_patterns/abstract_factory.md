@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger Problem
+:::danger[Problem]
 
 In some complex systems, you may need to create families of related objects that have compatible interfaces. For instance, in a graphical user interface (GUI) framework, you might need to create various UI components like buttons, text fields, and checkboxes. Each component has a different appearance and behavior, and these components must be consistent within the same theme (e.g., dark mode or light mode).
 
@@ -72,7 +72,7 @@ In this code, we create UI components (buttons and text fields) without consider
 
 ## Solution
 
-:::success Factory Pattern Solution
+:::success[Factory Pattern Solution]
 The Factory Method Pattern addresses the object creation problem by defining an interface (or abstract class) for creating objects, but allowing subclasses to decide the actual class to instantiate. It abstracts the process of object creation, promoting loose coupling between the client code and the classes being created. This way, you can add new classes (new types of objects) without modifying the existing client code.
 
 

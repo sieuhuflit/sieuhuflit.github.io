@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Chain of Responsibility Pattern Problem:
+:::danger[The Chain of Responsibility Pattern Problem:]
 In software development, you may have scenarios where multiple objects need to process a request or perform some action, but you don't want to hardcode the specific handling order or make the client code aware of all possible handlers. Traditional approaches involve tight coupling between the client and the handling logic, leading to inflexible code.
 
 For example, consider a situation where you have a series of validators to check user input. Without the Chain of Responsibility Pattern, you might need to explicitly call each validator in a specific order in the client code, which can be cumbersome and inflexible.
@@ -57,7 +57,7 @@ In this code, we have two validation classes (InputValidator and LengthValidator
 
 ## Solution
 
-:::success The Chain of Responsibility Pattern Solution:
+:::success[The Chain of Responsibility Pattern Solution:]
 The Chain of Responsibility Pattern addresses this issue by creating a chain of handler objects, each responsible for processing a specific type of request. Each handler has a reference to the next handler in the chain. When a request is made, it's passed along the chain until a handler can process it. This allows for flexible, decoupled, and extensible handling logic.
 
 ```js

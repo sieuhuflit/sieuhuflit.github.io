@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Visitor Pattern Problem:
+:::danger[The Visitor Pattern Problem:]
 In software development, you may have a complex object structure with multiple types of elements or nodes. When you need to perform various operations on these elements, adding new operations or behaviors to the elements can become challenging, especially if the element classes are scattered throughout your codebase. Without the Visitor Pattern, you might resort to using multiple conditional statements (e.g., using instanceof) to apply different behaviors to different types of elements, resulting in code that is hard to maintain and extend.
 
 For example, consider a system with different shapes (e.g., circles, squares, triangles) that need to be rendered and printed. Without the Visitor Pattern, you might have to add rendering and printing logic directly into each shape class.
@@ -68,7 +68,7 @@ In this code, rendering and printing logic is directly implemented in each shape
 
 ## Solution
 
-:::success The Visitor Pattern Solution:
+:::success[The Visitor Pattern Solution:]
 The Visitor Pattern allows you to define a separate visitor class for each operation or behavior that you want to apply to elements in an object structure. Elements (objects) accept visitors, and the visitors perform the desired operations on the elements. This pattern promotes flexibility by allowing you to add new operations (visitor classes) without modifying the element classes.
 
 ```js

@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Iterator Pattern Problem:
+:::danger[The Iterator Pattern Problem:]
 In software development, you may need to access elements of a collection (like an array or a list) without exposing the underlying data structure. Directly accessing the collection's elements can lead to tight coupling between client code and the collection, making it challenging to change the data structure or traverse it in different ways.
 
 For example, consider a scenario where you have a collection of books, and you want to provide a way to access and iterate through these books. Without the Iterator Pattern, client code might need to know the internal details of the collection, making it less maintainable.
@@ -42,7 +42,7 @@ In this code, client code directly accesses the collection's elements, making it
 
 ## Solution
 
-:::success The Iterator Pattern Solution:
+:::success[The Iterator Pattern Solution:]
 The Iterator Pattern provides a way to access elements of a collection without exposing its underlying structure. It defines a common interface for iterators, which are responsible for traversing the collection and providing access to its elements. This decouples the client code from the collection and allows for flexibility in iterating over different types of collections.
 
 ```js

@@ -1,7 +1,8 @@
 {
-  "label": "Behavior Design Patterns",
+  "label": "Behavioral Design Patterns",
   "link": {
     "type": "generated-index",
     "description": "Behavior Design Patterns"
-  }
+  },
+  "position": 3
 }

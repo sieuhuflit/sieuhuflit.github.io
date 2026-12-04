@@ -1,6 +1,6 @@
 # Optimal freelancing
 
-:::info Optimal freelancing
+:::info[Optimal freelancing]
 
 You recently started freelance software development and have been offered a variety of job opportunities. Each job has a deadline, meaning there is no value in completing the work after the deadline. Additionally, each job has an associated payment representing the profit for completing that job. Given this information, write a function that returns the maximum profit that can be obtained in a 7-day period.
 
