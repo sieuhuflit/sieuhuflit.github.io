@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Prototype Pattern Problem:
+:::danger[The Prototype Pattern Problem:]
 In software development, you often encounter situations where you need to create objects that are similar to existing objects, but you want to avoid the overhead of creating these objects from scratch. Creating new instances by manually copying properties from an existing object can be error-prone and time-consuming, especially when dealing with complex objects.
 
 For example, in a graphics application, you might have predefined shapes like circles, rectangles, and triangles. Creating new instances of these shapes with the same properties requires duplicating code and initializing each property individually.
@@ -56,7 +56,7 @@ In this code, we create different shapes (circles and rectangles) without using 
 
 ## Solution
 
-:::success The Prototype Pattern Solution:
+:::success[The Prototype Pattern Solution:]
 The Prototype Pattern allows you to create new objects by copying an existing object (the prototype). It provides a way to clone objects while keeping the object creation process abstracted from the client code. It's particularly useful when creating objects with shared characteristics.
 
 ```js

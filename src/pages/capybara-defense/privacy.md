@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/Page.astro
 title: Capybara Defense Privacy Policy
 description: How Capybara Defense handles your data.
 ---

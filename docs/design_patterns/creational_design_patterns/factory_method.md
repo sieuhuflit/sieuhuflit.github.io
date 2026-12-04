@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger Problem
+:::danger[Problem]
 
 In software design, you often encounter scenarios where you need to create objects of different types, but you want to abstract away the details of object creation from the client code. Directly instantiating objects using new can lead to tight coupling between the client code and the classes being instantiated, making it challenging to introduce new classes or change existing ones.
 
@@ -65,7 +65,7 @@ To address these issues, we can implement the Factory Method Pattern, as shown i
 
 ## Solution
 
-:::success Factory Pattern Solution
+:::success[Factory Pattern Solution]
 The Factory Method Pattern addresses the object creation problem by defining an interface (or abstract class) for creating objects, but allowing subclasses to decide the actual class to instantiate. It abstracts the process of object creation, promoting loose coupling between the client code and the classes being created. This way, you can add new classes (new types of objects) without modifying the existing client code.
 
 

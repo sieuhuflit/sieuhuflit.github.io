@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Command Pattern Problem:
+:::danger[The Command Pattern Problem:]
 In software development, you may have scenarios where you need to decouple an object that issues commands from the objects that perform the actual operations in response to those commands. Without proper decoupling, adding new commands or modifying existing ones can become challenging and lead to tight coupling between sender and receiver objects.
 
 For example, consider a remote control for a home theater system. The remote control needs to send commands like "turn on TV" or "increase volume." Without the Command Pattern, you might need to implement these commands directly in the remote control, making it difficult to add new commands or change existing ones.
@@ -43,7 +43,7 @@ In this code, the remote control directly calls the turnOn method of the TV, res
 
 ## Solution
 
-:::success The Command Pattern Solution:
+:::success[The Command Pattern Solution:]
 The Command Pattern decouples the sender of a command from the receiver of the command by encapsulating the request as an object. It involves defining command objects that encapsulate a specific action and its parameters. These command objects can be stored, passed around, and executed at a later time. This decoupling allows for flexibility in adding new commands and supporting undo/redo operations.
 
 ```js

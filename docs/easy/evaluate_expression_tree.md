@@ -5,7 +5,7 @@ tags:
 
 # Evaluate Expression Tree
 
-:::info Evaluate Expression Tree
+:::info[Evaluate Expression Tree]
 
 You're given a binary expression tree. Write a function to evaluate this tree mathematically and return a single resulting integer.
 

@@ -1,6 +1,6 @@
 # Product Sum
 
-:::info Product Sum
+:::info[Product Sum]
 
 Write a function that takes in a "special" array and returns its product sum.
 

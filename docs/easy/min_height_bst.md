@@ -5,7 +5,7 @@ tags:
 
 # Min Height BST
 
-:::info Min Height BST
+:::info[Min Height BST]
 Write a function that takes in a non-empty sorted array of distinct integers, constructs a BST from the integers, and returns the root of the BST.
 
 The function should minimize the height of the BST.

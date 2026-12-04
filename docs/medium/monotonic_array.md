@@ -5,7 +5,7 @@ tags:
 
 # Monotonic Array
 
-:::info Monotonic Array
+:::info[Monotonic Array]
 
 Write a function that takes in an array of integers and returns a boolean representing whether the array is monotonic.
 

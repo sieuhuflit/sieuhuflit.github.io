@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { noteSections, noteTitle } from '../../lib/notes';
+
+const sections = await noteSections();
+const total = sections.reduce((n, s) => n + s.notes.length, 0);
+// Sections of one top-level group render under one heading (Design Patterns has three).
+const groups: { group: string; anchor: string; sections: typeof sections }[] = [];
+for (const s of sections) {
+  const last = groups.at(-1);
+  if (last && last.group === s.group) last.sections.push(s);
+  else groups.push({ group: s.group, anchor: s.key.split('/')[0], sections: [s] });
+}
+---
+
+<Base title="Coding notes" description="Algorithm problems and design patterns, with solutions in JavaScript.">
+  <h1 class="page-title">Coding notes</h1>
+  <p class="lede">{total} notes: algorithm problems and design patterns, with solutions in JavaScript.</p>
+  {groups.map((g) => (
+    <div class="group" id={g.anchor}>
+      <h2>{g.group}</h2>
+      {g.sections.map((s) => (
+        <>
+          {g.sections.length > 1 && <h3>{s.label}</h3>}
+          <ul class="note-list">
+            {s.notes.map((n) => (
+              <li><a href={`/docs/${n.id}`}>{noteTitle(n)}</a></li>
+            ))}
+          </ul>
+        </>
+      ))}
+    </div>
+  ))}
+</Base>

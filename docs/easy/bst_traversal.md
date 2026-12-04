@@ -5,7 +5,7 @@ tags:
 
 # BST Traversal
 
-:::info BST Traversal
+:::info[BST Traversal]
 Write three functions that take in a Binary Search Tree (BST) and an empty array, traverse the BST, add its nodes' values to the input array, and return that array. The three functions should traverse the BST using the in-order, pre-order, and post-order tree-traversal techniques, respectively.
 
 If you're unfamiliar with tree-traversal techniques, we recommend watching the Conceptual Overview section of this question's video explanation before starting to code.

@@ -1,0 +1,62 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description = 'Projects and coding notes by Sieu Thai.' } = Astro.props;
+const fullTitle = title ? `${title} · Sieu Thai` : 'Sieu Thai';
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/docs', label: 'Notes' },
+  { href: '/capybara-defense', label: 'Capybara Defense' },
+];
+const current = (href: string) =>
+  href === '/' ? path === '/' : path === href || path.startsWith(href + '/');
+const canonical = new URL(path, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">sieuhuflit</a>
+        <nav class="nav" aria-label="Main">
+          {nav.map((item) => (
+            <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>
+              {item.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© {new Date().getFullYear()} Sieu Thai</span>
+        <span>
+          <a href="https://github.com/sieuhuflit">GitHub</a>{' · '}
+          <a href="mailto:sieuhuflit@gmail.com">Email</a>
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>

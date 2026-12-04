@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Facade Pattern Problem:
+:::danger[The Facade Pattern Problem:]
 In software development, you may encounter complex subsystems or libraries with many individual components and interactions. As the complexity of a system grows, managing these components and their interactions can become challenging and error-prone. Client code may need to interact with multiple components, leading to tight coupling and increased complexity.
 
 For example, imagine a multimedia subsystem with classes for audio, video, and display. To play a multimedia file, you might need to initialize and coordinate these components individually, resulting in complex code for clients.

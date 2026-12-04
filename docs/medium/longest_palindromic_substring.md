@@ -1,6 +1,6 @@
 # Longest Palindromic Substring
 
-:::info Longest Palindromic Substring
+:::info[Longest Palindromic Substring]
 
 Write a function that, given a string, returns its longest palindromic substring.
 

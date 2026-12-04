@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/Page.astro
 title: Capybara Defense Support
 description: Help and contact for Capybara Defense.
 ---

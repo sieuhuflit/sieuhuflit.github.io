@@ -5,7 +5,7 @@ tags:
 
 # BST Construction
 
-:::info BST Construction
+:::info[BST Construction]
 
 Write a BST class for a Binary Search Tree. The class should support:
 

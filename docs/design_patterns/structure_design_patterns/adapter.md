@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Adapter Pattern Problem:
+:::danger[The Adapter Pattern Problem:]
 In software development, you may encounter situations where two existing classes or interfaces have incompatible methods or interfaces. This can occur when working with external libraries or legacy code that cannot be changed. It becomes challenging to use these classes together in a seamless way without modifying their source code.
 
 For example, you may have one class that expects data in one format (e.g., JSON), while another class provides data in a different format (e.g., XML). Using these classes together without an adapter can result in code that is tightly coupled and hard to maintain.
@@ -42,7 +42,7 @@ In this code, we have two existing classes, JSONHandler and XMLProcessor, with i
 
 ## Solution
 
-:::success The Adapter Pattern Solution:
+:::success[The Adapter Pattern Solution:]
 The Adapter Pattern allows you to create a bridge between two incompatible interfaces, making them work together seamlessly. It involves creating an adapter class that wraps one of the incompatible classes and provides a consistent interface that the client code can use. The adapter translates requests from the client code into calls that are compatible with the wrapped class.
 
 ```js

@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Proxy Pattern Problem:
+:::danger[The Proxy Pattern Problem:]
 In software development, you may encounter situations where you need to control access to an object or add some additional functionality to an object without modifying its code directly. Traditional approaches involve direct access to the object, which can result in issues like unauthorized access, inefficient loading, or a lack of control over resource utilization.
 
 For example, consider a scenario where you want to control access to sensitive data or limit the number of database connections without altering the core functionality of the data access object.
@@ -31,7 +31,7 @@ In this code, we have a SensitiveData class that provides access to sensitive in
 
 ## Solution
 
-:::success The Proxy Pattern Solution:
+:::success[The Proxy Pattern Solution:]
 The Proxy Pattern provides a surrogate or placeholder for another object to control access to it. It acts as an intermediary, allowing you to add behaviors or control access to the real object. The proxy follows the same interface as the real object, and client code interacts with the proxy as if it were the real object.
 
 ```js

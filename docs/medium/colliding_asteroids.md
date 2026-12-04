@@ -1,6 +1,6 @@
 # Colliding Asteroids
 
-:::info Colliding Asteroids
+:::info[Colliding Asteroids]
 
 You're given an array of integers asteroids, where each integer represents the size of an asteroid. The sign of the integer represents the direction the asteroid is moving (positive = right, negative = left). All asteroids move at the same speed, meaning that two asteroids moving in the same direction can never collide.
 

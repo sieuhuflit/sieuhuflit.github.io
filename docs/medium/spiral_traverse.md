@@ -5,7 +5,7 @@ tags:
 
 # Spiral Traverse
 
-:::info Spiral Traverse
+:::info[Spiral Traverse]
 
 Write a function that takes in an n x m two-dimensional array (that can be square-shaped when n == m) and returns a one-dimensional array of all the array's elements in spiral order.
 
@@ -23,7 +23,6 @@ array = [
 Sample Output
 ```
 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
-```
 ```
 :::
 

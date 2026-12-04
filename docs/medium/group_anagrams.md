@@ -1,6 +1,6 @@
 # Group Anagrams
 
-:::info Group Anagrams
+:::info[Group Anagrams]
 
 Write a function that takes in an array of strings and groups anagrams together.
 

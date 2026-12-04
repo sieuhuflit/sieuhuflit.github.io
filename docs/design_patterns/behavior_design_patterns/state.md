@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The State Pattern Problem:
+:::danger[The State Pattern Problem:]
 In software development, you may have objects that change their behavior based on their internal state. Managing these state transitions can become complex without proper structure. Without the State Pattern, you might use a multitude of conditional statements to manage these state changes, resulting in code that is difficult to maintain and extend.
 
 For example, consider a vending machine that dispenses items based on its current state. Without the State Pattern, you might have numerous if-else statements to handle different states, making the code error-prone and challenging to modify.
@@ -76,7 +76,7 @@ In this code, managing the state of the vending machine without the State Patter
 
 ## Solution
 
-:::success The State Pattern Solution:
+:::success[The State Pattern Solution:]
 The State Pattern allows an object to change its behavior when its internal state changes. It involves defining a set of state classes, each representing a specific behavior, and allowing the context object (the object whose behavior changes) to delegate state-specific operations to the current state object. This pattern simplifies the management of state transitions and promotes cleaner and more maintainable code.
 
 ```js

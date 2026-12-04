@@ -1,6 +1,6 @@
 # Valid IP Addresses
 
-:::info Valid IP Addresses
+:::info[Valid IP Addresses]
 You're given a string of length 12 or smaller, containing only digits. Write a function that returns all the possible IP addresses that can be created by inserting three .s in the string.
 
 An IP address is a sequence of four positive integers that are separated by .s, where each individual integer is within the range 0 - 255, inclusive.

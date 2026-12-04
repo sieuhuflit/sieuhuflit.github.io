@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/Page.astro
 title: Capybara Defense
 description: Capybara Defense, a backpack-merge tower defense game for iOS and Android.
 ---

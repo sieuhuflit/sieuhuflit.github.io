@@ -2,7 +2,7 @@
 
 # Problem
 
-:::danger The Builder Pattern Problem:
+:::danger[The Builder Pattern Problem:]
 
 In software development, you often encounter scenarios where you need to create complex objects with many optional and configurable properties. If you use a constructor with numerous parameters or setters to initialize objects, it can lead to unreadable and error-prone code. Furthermore, it becomes challenging to enforce a consistent and valid object state.
 
@@ -48,7 +48,7 @@ In this code, we create a complex Document object with many optional properties 
 
 ## Solution
 
-:::success The Builder Pattern Solution:
+:::success[The Builder Pattern Solution:]
 The Builder Pattern separates the construction of a complex object from its representation, allowing you to create an object step by step. It provides a clear and fluent interface for setting object properties and ensures that the object is in a valid state at each step. This pattern improves code readability and maintainability when dealing with complex object construction.
 
 ```js

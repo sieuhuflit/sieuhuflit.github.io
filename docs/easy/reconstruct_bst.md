@@ -5,7 +5,7 @@ tags:
 
 # Reconstruct BST
 
-:::info Reconstruct BST
+:::info[Reconstruct BST]
 The pre-order traversal of a Binary Tree is a traversal technique that starts at the tree's root node and visits nodes in the following order:
 
 Current node
